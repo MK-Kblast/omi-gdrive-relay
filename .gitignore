@@ -1,0 +1,36 @@
+# 인증 정보 — 절대 커밋 금지
+secrets/*.json
+credentials.json
+token.json
+*.tmp
+
+# 실행 산출물
+spool/
+mock-drive/
+*.log
+.env
+
+# 파이썬
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# 인증·비밀값 (추가 안전장치)
+secrets/*
+!secrets/README.txt
+.env.*
+!.env.example
+*.pem
+*.key
+client_secret*.json
+
+# 녹음·전사 산출물은 절대 올리지 않음
+*.wav
+*.mp3
+*.pcm
+*.m4a
+
+# OS
+.DS_Store
+Thumbs.db

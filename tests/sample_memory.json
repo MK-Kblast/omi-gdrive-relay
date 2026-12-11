@@ -1,0 +1,86 @@
+{
+  "id": "memory_abc123",
+  "created_at": "2024-07-22T23:59:45.910559+00:00",
+  "started_at": "2024-07-21T22:34:43.384323+00:00",
+  "finished_at": "2024-07-21T22:35:43.384323+00:00",
+  "language": "en",
+  "source": "omi",
+  "visibility": "private",
+  "discarded": false,
+  "folder_id": "folder_uuid",
+  "folder_name": "Work",
+  "transcript_segments": [
+    {
+      "id": "seg_1",
+      "text": "Let's discuss the project timeline.",
+      "speaker": "SPEAKER_00",
+      "speaker_id": 0,
+      "speaker_name": "John",
+      "is_user": false,
+      "start": 10.0,
+      "end": 15.0
+    },
+    {
+      "id": "seg_2",
+      "text": "Agreed, let's start with iOS.",
+      "speaker": "SPEAKER_01",
+      "speaker_id": 1,
+      "is_user": true,
+      "start": 16.0,
+      "end": 18.0
+    },
+    {
+      "id": "seg_3",
+      "text": "The proposal needs a budget line.",
+      "speaker": "SPEAKER_01",
+      "speaker_id": 1,
+      "is_user": false,
+      "start": 1721601313.38,
+      "end": 1721601318.38
+    }
+  ],
+  "structured": {
+    "title": "Project Timeline Discussion",
+    "overview": "The team agreed to start with the iOS app and to send a proposal by Friday.",
+    "gist": "iOS first, proposal by Friday",
+    "emoji": "📅",
+    "category": "work",
+    "meeting_type": "team_sync",
+    "sections": [
+      {
+        "heading": "결정 사항",
+        "body_markdown": "- iOS 부터 시작한다.\n- 예산 항목을 추가한다.",
+        "kind": "main"
+      }
+    ],
+    "insights": [
+      {"text": "지난 회의에서도 iOS 우선이 논의되었다.", "kind": "prior_meeting"}
+    ],
+    "action_items": [
+      {
+        "description": "Send project proposal by Friday",
+        "completed": false,
+        "owner_name": "John",
+        "due_at": "2024-07-26T09:00:00+00:00",
+        "due_certainty": "confirmed"
+      },
+      {
+        "description": "Share meeting notes",
+        "completed": true
+      }
+    ],
+    "events": [
+      {
+        "title": "Kickoff",
+        "description": "iOS 착수 회의",
+        "start": "2024-07-25T01:00:00+00:00",
+        "duration": 45,
+        "created": false
+      }
+    ],
+    "participants": [
+      {"name": "John", "organization": "Acme", "role": "PM", "source": "roster"}
+    ]
+  },
+  "apps_response": []
+}

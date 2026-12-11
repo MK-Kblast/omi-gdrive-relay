@@ -1,0 +1,12 @@
+.git
+.gitignore
+secrets/*.json
+spool
+mock-drive
+__pycache__
+*.pyc
+.pytest_cache
+.venv
+tests
+*.log
+.env
