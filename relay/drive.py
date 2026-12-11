@@ -1,4 +1,5 @@
 """Google Drive 업로드 클라이언트 (실제 / MOCK 두 가지).
+Google Drive upload client (real and mock).
 
 실제 클라이언트는 OAuth 2.0 사용자 인증(credentials.json → token.json)을 쓴다.
 서비스 계정은 개인 Gmail 드라이브에 저장 용량이 없어 쓸 수 없다.

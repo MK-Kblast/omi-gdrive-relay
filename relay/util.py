@@ -1,4 +1,7 @@
-"""공통 유틸: 시간대 변환, 안전한 파일명, 시간 표기."""
+"""공통 유틸: 시간대 변환, 안전한 파일명, 시간 표기.
+
+Shared helpers: time zone conversion, safe file names, time formatting.
+"""
 
 from __future__ import annotations
 

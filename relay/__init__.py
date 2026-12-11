@@ -1,4 +1,5 @@
 """omi-gdrive-relay 내부 패키지.
+Internal package of omi-gdrive-relay.
 
 - config   : 환경변수 → 설정
 - audio    : PCM 스풀링·WAV/MP3·업로드·재시도

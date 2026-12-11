@@ -1,4 +1,7 @@
-"""환경변수(.env) → Config 변환과 검증."""
+"""환경변수(.env) → Config 변환과 검증.
+
+Environment variables (.env) → Config, with validation.
+"""
 
 from __future__ import annotations
 

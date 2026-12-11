@@ -1,4 +1,5 @@
 """Google Drive OAuth 2.0 최초 1회 인증 스크립트.
+One-time Google Drive OAuth 2.0 setup script (creates token.json).
 
 개인 Gmail Drive 는 서비스 계정에 저장 공간이 없으므로, 사용자 본인 계정으로
 동의를 받아 token.json(refresh token 포함)을 만든다. 이후 중계기는 이 파일로

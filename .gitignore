@@ -1,22 +1,22 @@
-# 인증 정보 — 절대 커밋 금지
+# 인증 정보 — 절대 커밋 금지 / Credentials — never commit
 secrets/*.json
 credentials.json
 token.json
 *.tmp
 
-# 실행 산출물
+# 실행 산출물 / Runtime output
 spool/
 mock-drive/
 *.log
 .env
 
-# 파이썬
+# 파이썬 / Python
 __pycache__/
 *.pyc
 .venv/
 .pytest_cache/
 
-# 인증·비밀값 (추가 안전장치)
+# 인증·비밀값 (추가 안전장치) / Credentials and secrets (extra safety net)
 secrets/*
 !secrets/README.txt
 .env.*
@@ -25,7 +25,7 @@ secrets/*
 *.key
 client_secret*.json
 
-# 녹음·전사 산출물은 절대 올리지 않음
+# 녹음·전사 산출물은 절대 올리지 않음 / Never upload recordings or transcripts
 *.wav
 *.mp3
 *.pcm

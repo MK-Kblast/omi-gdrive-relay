@@ -1,4 +1,5 @@
 """Omi → Google Drive 직행 초경량 웹훅 중계기.
+Ultra-light webhook relay that sends Omi audio and conversations straight to Google Drive.
 
 엔드포인트
   POST /webhook/audio-bytes   Omi 실시간 오디오 바이트(raw PCM16) 수신 → WAV/MP3 → Drive

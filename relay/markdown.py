@@ -1,4 +1,7 @@
-"""Omi 대화(Memory Creation / Conversation Events) 페이로드 → Markdown 문서."""
+"""Omi 대화(Memory Creation / Conversation Events) 페이로드 → Markdown 문서.
+
+Omi conversation (Memory Creation / Conversation Events) payload → Markdown document.
+"""
 
 from __future__ import annotations
 

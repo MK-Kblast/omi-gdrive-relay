@@ -1,10 +1,12 @@
 # 저사양 홈서버의 기존 작업을 방해하지 않도록 CPU/메모리/로그를 명시적으로 제한한다.
+# CPU, memory and logs are capped explicitly so the relay doesn't disturb other work on a low-power home server.
 services:
   omi-gdrive-relay:
     build:
       context: .
       args:
         # MP3 변환이 필요하면 "true" 로 바꾼다(이미지 +약 80MB, 변환 시 CPU 사용).
+        # Set to "true" for MP3 output (image +~80 MB, uses CPU while converting).
         WITH_FFMPEG: "false"
     image: omi-gdrive-relay:1.0.0
     container_name: omi-gdrive-relay
@@ -12,12 +14,15 @@ services:
     env_file:
       - .env
     # 터널(cloudflared)이 같은 호스트에서 붙으므로 외부에는 열지 않는다.
+    # Not exposed externally: the tunnel (cloudflared) connects on the same host.
     ports:
       - "127.0.0.1:8080:8080"
     volumes:
       # credentials.json / token.json (token 갱신을 위해 쓰기 허용)
+      # credentials.json / token.json (writable so the token can be refreshed)
       - ./secrets:/secrets
       # 임시 스풀: 업로드 완료 즉시 비워진다
+      # Temporary spool: emptied as soon as uploads finish
       - omi-spool:/data/spool
     mem_limit: 256m
     memswap_limit: 256m

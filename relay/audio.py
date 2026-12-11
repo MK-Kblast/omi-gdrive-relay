@@ -1,4 +1,5 @@
 """PCM16 오디오 청크 버퍼링 → WAV(선택 MP3) → Google Drive 업로드 → 즉시 삭제.
+PCM16 audio chunk buffering → WAV (optional MP3) → Google Drive upload → immediate deletion.
 
 설계 요점
 - 서버 RAM/디스크에 오래 남기지 않는다. 청크는 스풀 파일에 바로 흘려 쓰고,
